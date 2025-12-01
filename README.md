@@ -70,10 +70,10 @@ The script will:
 
 Example output:
 ```
-Correct: 1975
-Incorrect: 822
-True Positive Rate: 39.12%
-True Negative Rate: 88.44%
+Correct: 4070
+Incorrect: 862
+True Positive Rate: 39.06%
+True Negative Rate: 90.44%
 ```
 
 ## Modifying the Model
